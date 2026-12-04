@@ -12,6 +12,7 @@ Il repository contiene i file e le risorse del sito autore. Il sito presenta l'a
 
 - [Carlo Sorosina — Homepage](https://carlosorosina-bit.github.io/carlosorosina.github.io/)
 - [Appunti nell'anima. Riflessi sul lago del cuore](https://carlosorosina-bit.github.io/carlosorosina.github.io/libro-appunti-anima.html)
+- [Presentazioni e incontri con Carlo Sorosina](https://carlosorosina-bit.github.io/carlosorosina.github.io/presentazioni-incontri.html)
 - [Intervista ed estratto su Writer Officina](https://carlosorosina-bit.github.io/carlosorosina.github.io/writer-officina-carlo-sorosina.html)
 - [Perché ho scelto Silele Edizioni](https://carlosorosina-bit.github.io/carlosorosina.github.io/perche-ho-scelto-silele-edizioni.html)
 - [Tra Tavernola e Vigolo, il lago come memoria di famiglia](https://carlosorosina-bit.github.io/carlosorosina.github.io/tra-tavernola-vigolo-memoria-famiglia.html)
