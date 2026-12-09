@@ -691,6 +691,49 @@ blockquote{
 .lightbox-close:focus{
     outline:3px solid #fff;
 }
+.premio-layout{
+    display:grid;
+    grid-template-columns:minmax(0, 1fr) minmax(200px, 280px);
+    gap:20px;
+    align-items:center;
+    text-align:left;
+}
+
+.premio-diploma{
+    margin:0;
+    text-align:center;
+}
+
+.premio-diploma a{
+    display:block;
+}
+
+.premio-diploma img{
+    display:block;
+    width:100%;
+    height:auto;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+    cursor:zoom-in;
+}
+
+.premio-diploma figcaption{
+    margin-top:8px;
+    color:#607080;
+    font-size:0.95rem;
+    text-align:center;
+}
+
+@media (max-width:600px){
+    .premio-layout{
+        grid-template-columns:1fr;
+    }
+
+    .premio-diploma{
+        max-width:280px;
+        margin:0 auto;
+    }
+}
 </style>
 </head>
 
@@ -1054,78 +1097,60 @@ La recensione approfondisce i temi della memoria, del rapporto tra il Lago d'Ise
 </p>
 
 </div>
-<div style="
-max-width:620px;
-margin:25px auto 35px;
-padding:20px;
-border:1px solid #d8e0e6;
-border-radius:10px;
-background:#fafafa;
-text-align:center;
-">
+<section
+  class="section"
+  id="premio-agenda-poeti"
+  style="
+    max-width:620px;
+    margin:25px auto 35px;
+    padding:20px;
+    border:1px solid #d8e0e6;
+    border-radius:10px;
+    background:#fafafa;
+    text-align:center;
+  "
+  aria-labelledby="titolo-premio-agenda">
 
-<h2 style="margin-top:0;">
-🏆 Riconoscimento letterario
-</h2>
+  <h2 id="titolo-premio-agenda" style="margin-top:0;">
+    Segnalazione di Merito · Premio Agenda dei Poeti 2026
+  </h2>
 
-<p>
-<strong>Appunti nell'anima. Riflessi sul lago del cuore</strong>
-ha ottenuto la <strong>Segnalazione di Merito</strong>
-al <strong>XXXV Premio Internazionale Agenda dei Poeti 2026</strong>,
-sezione <em>Libro Edito Digitale - Poesia</em>.
-</p>
+  <div class="premio-layout">
+    <div>
+      <p>
+        <em>Appunti nell'anima. Riflessi sul lago del cuore</em>
+        ha ottenuto la Segnalazione di Merito al
+        XXXV Premio Internazionale Agenda dei Poeti 2026,
+        sezione Libro Edito Digitale – Poesia.
+      </p>
 
-<p style="margin-bottom:0;">
-📍 Milano, Circolo A. Volta · 29 novembre 2026
-</p>
-<a href="#premio-agenda-poeti">
-📸 Guarda la fotografia del diploma →
-</a>
-</div>
+      <p style="margin-bottom:0;">
+        📍 Milano, Circolo A. Volta · 29 novembre 2026
+      </p>
+    </div>
 
- <!-- Premio Agenda dei Poeti 2026 -->
-<div class="section" id="premio-agenda-poeti">
+    <figure class="premio-diploma">
+      <a
+        href="img/appunti/premio-agenda-poeti-2026.jpg"
+        onclick="openLightbox(
+          'img/appunti/premio-agenda-poeti-2026.jpg',
+          'Fotografia del diploma della Segnalazione di Merito'
+        ); return false;"
+        aria-label="Apri la fotografia del diploma a dimensione intera">
 
-<h2>Premio Agenda dei Poeti 2026</h2>
+        <img
+          src="img/appunti/premio-agenda-poeti-2026.jpg"
+          alt="Fotografia del diploma della Segnalazione di Merito"
+          width="1594"
+          height="2048"
+          loading="lazy"
+          decoding="async">
+      </a>
 
-<p>
-Diploma di Segnalazione di Merito conferito ad
-<em>Appunti nell'anima. Riflessi sul lago del cuore</em>
-nell'ambito del XXXV Premio Internazionale Agenda dei Poeti,
-sezione <em>Libro Edito Digitale - Poesia</em>.
-</p>
-
-<p>
-La cerimonia si è svolta il 29 novembre 2026 presso il
-Salone delle Grandi Feste del Circolo A. Volta di Milano.
-</p>
-
-<p style="font-size:0.95rem;color:#607080;text-align:center;margin-top:15px;">
-Diploma ricevuto in occasione della cerimonia del XXXV Premio Internazionale Agenda dei Poeti.
-</p>
-
-<div class="event-gallery">
-
-<a href="img/appunti/premio-agenda-poeti-2026.jpg"
-   onclick="openLightbox(
-   'img/appunti/premio-agenda-poeti-2026.jpg',
-   'Diploma di Segnalazione di Merito al Premio Agenda dei Poeti 2026'
-   ); return false;"
-   aria-label="Apri immagine a dimensione intera">
-
-<img
-src="img/appunti/premio-agenda-poeti-2026.jpg"
-alt="Diploma di Segnalazione di Merito al Premio Agenda dei Poeti 2026"
-width="1594"
-height="2048"
-loading="lazy"
-decoding="async">
-
-</a>
-
-</div>
-
-</div>
+      <figcaption>Diploma ufficiale.</figcaption>
+    </figure>
+  </div>
+</section>
  
  <!-- Evento pubblico e firmacopie -->
 <div class="section" id="microeditoria-chiari">
