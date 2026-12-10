@@ -109,11 +109,40 @@
     html { scroll-behavior:smooth; }
     body { max-width:900px; margin:0 auto; padding:20px; background:var(--white); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; font-size:1rem; line-height:1.7; text-rendering:optimizeLegibility; }
     @media (min-width:769px){ body{padding:30px;} }
-    h1,h2,h3 { color:var(--primary); line-height:1.3; }
-    h1 { margin:20px 0 16px; text-align:center; font-size:clamp(2rem,5vw,2.8rem); }
-    h2 { margin:42px 0 14px; font-size:clamp(1.45rem,3vw,1.8rem); }
-    h3 { margin:0 0 10px; font-size:1.25rem; }
-    p { margin:10px 0 14px; }
+
+    h1,h2,h3,h4 {
+  color:var(--primary);
+  line-height:1.3;
+}
+
+h1 {
+  margin:20px 0 16px;
+  text-align:center;
+  font-size:clamp(2rem,5vw,2.8rem);
+}
+
+h2 {
+  margin:42px 0 14px;
+  font-size:clamp(1.45rem,3vw,1.8rem);
+}
+
+h3 {
+  margin:0 0 10px;
+  font-size:1.25rem;
+}
+
+h4 {
+  margin: 22px 0 10px;
+  color: var(--primary);
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+p {
+  margin:10px 0 14px;
+}
+
     ul { margin:10px 0 16px; padding-left:1.5rem; }
     li { margin-bottom:6px; }
     a { color:var(--primary); text-decoration-thickness:1px; text-underline-offset:3px; }
@@ -147,7 +176,15 @@
     .meeting-list { display:grid; gap:22px; margin-top:22px; }
     .meeting-box { margin:0; padding:22px; border-left:4px solid var(--primary); border-radius:0 8px 8px 0; background:var(--background-light); }
     .current-book-box { margin:35px 0; padding:25px; border:1px solid var(--border); border-radius:10px; background:var(--white); }
-    .current-book-box h2,.future-box h2,.contact-box h2 { margin-top:0; }
+    .current-book-box h2,
+    .current-book-box h3,
+    .future-box h2,
+    .contact-box h2 {
+    margin-top:0;
+}
+.current-book-box h4 {
+  margin-top: 18px;
+}
     .text-link-list { display:flex; flex-wrap:wrap; gap:12px 22px; margin-top:20px; padding:0; list-style:none; }
     .text-link-list li { margin:0; }
     .text-link-list a { font-weight:700; }
@@ -187,7 +224,7 @@
     /* Preferenze di accessibilità e stampa */
     @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto;} *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important;} }
     @media (forced-colors:active){ .meeting-box,.current-book-box,.question-box,.future-box,.contact-box,.contact-button,.back-to-author,.menu-toggle{border:1px solid CanvasText;} }
-    @media print{ .skip-link,.site-navigation,.breadcrumb,.button-wrapper,.page-navigation{display:none;} body{max-width:none;padding:0;color:#000;font-size:11pt;} h1,h2,h3{color:#000;} .meeting-box,.current-book-box,.question-box,.future-box,.contact-box{break-inside:avoid;border-color:#777;background:transparent;} a{color:#000;text-decoration:underline;} }
+    @media print{ .skip-link,.site-navigation,.breadcrumb,.button-wrapper,.page-navigation{display:none;} body{max-width:none;padding:0;color:#000;font-size:11pt;} h1,h2,h3,h4{color:#000;} .meeting-box,.current-book-box,.question-box,.future-box,.contact-box{break-inside:avoid;border-color:#777;background:transparent;} a{color:#000;text-decoration:underline;} }
   </style>
 
   <script>
@@ -272,11 +309,15 @@
       <p>In presenza di un lettore, Carlo Sorosina può introdurre brevemente ogni testo e raccontare il ricordo, il luogo o la riflessione da cui è nato. L’alternanza tra racconto e lettura consente di lasciare alle parole il tempo necessario per raggiungere il pubblico.</p>
     </section>
 
+    <section aria-labelledby="proposte-opere">
+  <h2 id="proposte-opere">Proposte dedicate alle opere</h2>
+
+  <article aria-labelledby="appunti-incontro">
     <section class="current-book-box" aria-labelledby="appunti-incontro">
-      <h2 id="appunti-incontro">La proposta dedicata ad <em>Appunti nell’anima</em></h2>
+      <h3 id="appunti-incontro">La proposta dedicata ad <em>Appunti nell’anima</em></h3>
       <p><em>Appunti nell’anima. Riflessi sul lago del cuore</em> può diventare il punto di partenza per un incontro dedicato alla memoria, ai legami umani e ai luoghi che continuano a vivere dentro di noi.</p>
       <p>I testi nascono dall’osservazione della quotidianità e dei piccoli gesti che lasciano una traccia nel tempo. Il Lago d’Iseo accompagna l’opera come luogo reale, affettivo e simbolico.</p>
-      <h3>I temi dell’incontro</h3>
+      <h4>I temi dell’incontro</h4>
       <ul>
         <li>La memoria personale e familiare.</li>
         <li>Le tracce lasciate dalle relazioni umane.</li>
@@ -294,7 +335,7 @@
     </section>
 
     <section aria-labelledby="partecipazione">
-      <h2 id="partecipazione">Un incontro aperto alla partecipazione</h2>
+      <h4 id="partecipazione">Un incontro aperto alla partecipazione</h4>
       <p>Durante gli incontri dedicati ad <em>Appunti nell’anima</em>, le letture possono aprire uno spazio di confronto attraverso alcune domande semplici.</p>
       <p>La partecipazione è sempre libera: ciascuno può condividere un’esperienza oppure limitarsi ad ascoltare.</p>
       <div class="question-list">
@@ -303,6 +344,8 @@
         <blockquote class="question-box"><p>Vi è mai capitato che un paesaggio vi riportasse improvvisamente a una persona o a un momento della vostra vita?</p></blockquote>
       </div>
     </section>
+  </article>
+</section>
 
     <section aria-labelledby="destinatari">
       <h2 id="destinatari">A chi si rivolgono gli incontri</h2>
@@ -394,3 +437,4 @@
   </script>
 </body>
 </html>
+
